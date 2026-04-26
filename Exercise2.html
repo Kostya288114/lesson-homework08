@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <!-- Задача 3 -->
+      <!-- Дано масив імен учнів. З’ясувати скільки разів зустрічається ім’я «Іван». -->
+
+      <script>
+
+      // const studentsName = ["Іван", "Галина", "Олександр", "Марія", "Іван", "Тарас"]
+
+      // function getCorrectNameCount(arr) {
+      //   let count = 0
+
+      //   for (let i = 0; i < arr.length; i++) {
+      //     if (arr[i] === "Іван") {
+      //       count++
+      //     }
+      //   }
+
+      //   return count
+      // }
+
+      // const result = getCorrectNameCount(studentsName)
+
+      // document.write(`Ім'я Іван зустрічається  ${result}рази`)
+
+
+
+      const numbers = [5, 12, 8, 20, 3, 15]
+
+      function getMaxNumbers(arr) {
+        let maxNumbers = 0 
+        for (let i = 0; i < arr.length; i++) {
+          if (arr[i] > 10) {
+            maxNumbers++
+          }
+        }
+        return maxNumbers
+      }
+
+      const maxResult = getMaxNumbers(numbers)
+
+      document.write(`Є ${maxResult} більші за 10`)
+
+
+
+
+    </script>
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
